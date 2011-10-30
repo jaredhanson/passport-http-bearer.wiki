@@ -8,4 +8,4 @@ Welcome to the Passport-HTTP-Bearer wiki!
 
 #### Specifications
 
-- [http://tools.ietf.org/html/draft-ietf-oauth-v2-bearer](http://tools.ietf.org/html/draft-ietf-oauth-v2-bearer)
+- [The OAuth 2.0 Authorization Protocol: Bearer Tokens](http://tools.ietf.org/html/draft-ietf-oauth-v2-bearer)
